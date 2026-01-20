@@ -1,0 +1,10 @@
+simple_note = []
+while True:
+    options = input('Если хотите ввести задачу нажмите Y, если хотите увидеть имеющиеся задачи введите X: ')
+    if options == 'Y':
+        task = input('введите задачу: ')
+        simple_note.append(task)
+    if options == 'X':
+        print(f'Вот ваши задачи: {simple_note}')
+    else:
+        break
