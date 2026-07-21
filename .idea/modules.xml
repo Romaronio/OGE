@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/егэ материалы.iml" filepath="$PROJECT_DIR$/.idea/егэ материалы.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/огэ материалы.iml" filepath="$PROJECT_DIR$/.idea/огэ материалы.iml" />
+>>>>>>> b37115d94957647f1db3341a1a238b514f472543
     </modules>
   </component>
 </project>
