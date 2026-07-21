@@ -1,4 +1,4 @@
-f = open('24_28765.txt')
+f = open('../24_28765.txt')
 s = f.readline()
 k = 0
 N = 0
